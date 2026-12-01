@@ -336,3 +336,52 @@
   overflow: hidden;
   background: #0f0f1a;
 }
+
+/* ── /android page ─────────────────────────────────────────────── */
+
+/* Hero phone: slide to the second wallet and back, like the in-app pager */
+@keyframes android-swipe {
+  0%, 38% { transform: translateX(0); }
+  46%, 88% { transform: translateX(-100%); }
+  96%, 100% { transform: translateX(0); }
+}
+.animate-android-swipe {
+  animation: android-swipe 8s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+
+/* Touch indicator synced with android-swipe */
+@keyframes android-touch {
+  0%, 35% { opacity: 0; transform: translateX(70px) scale(0.6); }
+  38% { opacity: 1; transform: translateX(70px) scale(1); }
+  46% { opacity: 1; transform: translateX(-70px) scale(1); }
+  49%, 85% { opacity: 0; transform: translateX(-70px) scale(0.6); }
+  88% { opacity: 1; transform: translateX(-70px) scale(1); }
+  96% { opacity: 1; transform: translateX(70px) scale(1); }
+  99%, 100% { opacity: 0; transform: translateX(70px) scale(0.6); }
+}
+.animate-android-touch {
+  animation: android-touch 8s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+
+/* QR scanner line */
+@keyframes android-scan {
+  0%, 100% { top: 6%; }
+  50% { top: 94%; }
+}
+.animate-android-scan {
+  animation: android-scan 2.2s ease-in-out infinite;
+}
+
+/* Flowing dashed connector lines */
+@keyframes android-dash {
+  to { stroke-dashoffset: -16; }
+}
+.animate-android-dash {
+  animation: android-dash 1s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .android-page * {
+    animation: none !important;
+  }
+}
