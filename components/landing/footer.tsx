@@ -12,7 +12,7 @@ export const Footer = () => (
           />
         </div>
 
-        <div className='flex items-center gap-6 text-xs text-white/20 font-mono'>
+        <div className='flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-white/20 font-mono'>
           <a
             href='https://docs.lawallet.io'
             target='_blank'
@@ -42,6 +42,12 @@ export const Footer = () => (
             className='hover:text-lw-gold transition-colors duration-300'
           >
             OpenSats
+          </a>
+          <a
+            href='/android'
+            className='hover:text-lw-gold transition-colors duration-300'
+          >
+            Android
           </a>
           <a
             href='/download'

@@ -36,17 +36,20 @@ export const Header = () => {
           </span>
         </div>
         <nav className="hidden md:flex items-center gap-6">
-          <a href="#features" className="text-sm text-white/50 hover:text-lw-gold transition-colors duration-300">
+          <a href="/#features" className="text-sm text-white/50 hover:text-lw-gold transition-colors duration-300">
             Features
           </a>
-          <a href="#deploy" className="text-sm text-white/50 hover:text-lw-gold transition-colors duration-300">
+          <a href="/#deploy" className="text-sm text-white/50 hover:text-lw-gold transition-colors duration-300">
             Deploy
           </a>
-          <a href="#nfc-cards" className="text-sm text-white/50 hover:text-lw-gold transition-colors duration-300">
+          <a href="/#nfc-cards" className="text-sm text-white/50 hover:text-lw-gold transition-colors duration-300">
             NFC Cards
           </a>
-          <a href="#roadmap" className="text-sm text-white/50 hover:text-lw-gold transition-colors duration-300">
+          <a href="/#roadmap" className="text-sm text-white/50 hover:text-lw-gold transition-colors duration-300">
             Roadmap
+          </a>
+          <a href="/android" className="text-sm text-white/50 hover:text-lw-gold transition-colors duration-300">
+            Android
           </a>
         </nav>
         <div className="flex items-center gap-3">
