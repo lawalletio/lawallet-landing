@@ -109,7 +109,7 @@ const ScanCard = () => {
               <span key={corner} className={`absolute h-6 w-6 border-lightning_blue ${corner}`} />
             )
           )}
-          <span className="absolute inset-x-2 h-0.5 rounded-full bg-lightning_blue shadow-[0_0_14px_3px_rgba(14,165,233,0.7)] animate-android-scan" />
+          <span className="absolute inset-x-2 h-0.5 rounded-full bg-lightning_blue shadow-[0_0_14px_3px_rgba(76, 141, 255,0.7)] animate-android-scan" />
         </div>
 
         <div className="min-w-0 flex-1">

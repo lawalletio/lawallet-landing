@@ -11,6 +11,8 @@ const config = {
     '*.{js,ts,jsx,tsx,mdx}'
   ],
   prefix: '',
+  // eslint-disable-next-line @typescript-eslint/no-require-imports
+  presets: [require('@lawallet/branding/tokens/tailwind.preset.cjs')],
   theme: {
     container: {
       center: true,
@@ -30,14 +32,16 @@ const config = {
         ring: 'hsl(var(--ring))',
         background: 'hsl(var(--background))',
         foreground: 'hsl(var(--foreground))',
-        'guita': '#00836d',
-        'nwc-purple': 'hsl(251 100% 74%)',
+        // ponytail: the old colour names now point at brand tokens (one tone per page: Lightning blue on the web).
+        // Rename them in the components when they are next rewritten.
+        'guita': '#4CB3B3',
+        'nwc-purple': '#82AFFF',
         'nwc-highlight': 'hsl(40 100% 85%)',
-        'lw-teal': '#26A69A',
-        'lw-gold': '#00836d',
-        'lw-coral': '#E53935',
-        'lw-dark': '#0A0A0F',
-        'lightning_blue': '#0EA5E9',
+        'lw-teal': '#82AFFF',
+        'lw-gold': '#4C8DFF',
+        'lw-coral': '#F87171',
+        'lw-dark': '#0A0A0A',
+        'lightning_blue': '#4C8DFF',
         primary: {
           DEFAULT: 'hsl(var(--primary))',
           foreground: 'hsl(var(--primary-foreground))'

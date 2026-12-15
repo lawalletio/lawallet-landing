@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import { Download as DownloadIcon } from 'lucide-react'
-import { Footer } from '@/components/landing'
+import { Footer, Header } from '@/components/landing'
 
 export const metadata: Metadata = {
   title: 'Download — LaWallet',
@@ -32,19 +32,7 @@ const apps = [
 export default function DownloadPage() {
   return (
     <div className="relative min-h-[100dvh] w-full bg-black text-white">
-      <header className="sticky top-0 z-50 border-b border-white/[0.06] bg-black/70 backdrop-blur-xl">
-        <div className="max-w-3xl mx-auto px-4 py-4 flex items-center justify-between">
-          <a href="/" aria-label="LaWallet home">
-            <img src="/logos/lawallet.svg" alt="LaWallet" className="h-6 w-auto opacity-90" />
-          </a>
-          <a
-            href="/"
-            className="text-sm text-white/50 hover:text-lw-gold transition-colors duration-300"
-          >
-            ← Back to home
-          </a>
-        </div>
-      </header>
+      <Header />
 
       <main className="max-w-3xl mx-auto px-4 py-16">
         <h1 className="text-3xl sm:text-4xl font-bold tracking-tight">Download</h1>

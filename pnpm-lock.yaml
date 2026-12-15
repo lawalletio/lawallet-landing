@@ -8,6 +8,9 @@ importers:
 
   .:
     dependencies:
+      '@lawallet/branding':
+        specifier: github:lawalletio/branding
+        version: https://codeload.github.com/lawalletio/branding/tar.gz/c5997b54272e6f46970de9a40cc9744ceb8fd226
       '@noble/hashes':
         specifier: ^2.0.1
         version: 2.0.1
@@ -243,6 +246,10 @@ packages:
 
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
+
+  '@lawallet/branding@https://codeload.github.com/lawalletio/branding/tar.gz/c5997b54272e6f46970de9a40cc9744ceb8fd226':
+    resolution: {tarball: https://codeload.github.com/lawalletio/branding/tar.gz/c5997b54272e6f46970de9a40cc9744ceb8fd226}
+    version: 0.1.0
 
   '@next/env@16.1.6':
     resolution: {integrity: sha512-N1ySLuZjnAtN3kFnwhAwPvZah8RJxKasD7x1f8shFqhncnWZn4JMfg37diLNuoHsLAlrDfM3g4mawVdtAG8XLQ==}
@@ -1177,6 +1184,8 @@ snapshots:
     dependencies:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.5.5
+
+  '@lawallet/branding@https://codeload.github.com/lawalletio/branding/tar.gz/c5997b54272e6f46970de9a40cc9744ceb8fd226': {}
 
   '@next/env@16.1.6': {}
 

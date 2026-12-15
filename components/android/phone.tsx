@@ -19,7 +19,7 @@ export const Phone = ({
 }) => (
   <div
     className={cn(
-      'relative w-[250px] sm:w-[290px] shrink-0 rounded-[2.6rem] p-[7px] bg-gradient-to-b from-[#30333d] via-[#17191f] to-[#0c0d11] shadow-[0_0_0_1px_rgba(255,255,255,0.08),0_40px_80px_-20px_rgba(0,0,0,0.9),0_0_90px_-20px_rgba(0,131,109,0.35)]',
+      'relative w-[250px] sm:w-[290px] shrink-0 rounded-[2.6rem] p-[7px] bg-gradient-to-b from-[#30333d] via-[#17191f] to-[#0c0d11] shadow-[0_0_0_1px_rgba(255,255,255,0.08),0_40px_80px_-20px_rgba(0,0,0,0.9),0_0_90px_-20px_rgba(76, 141, 255,0.35)]',
       className
     )}
   >

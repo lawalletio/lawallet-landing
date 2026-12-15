@@ -1,18 +1,20 @@
 import type React from 'react'
-import type { Metadata } from 'next'
-import { Inter } from 'next/font/google'
+import type { Metadata, Viewport } from 'next'
+import { Geist, Geist_Mono } from 'next/font/google'
 import Script from 'next/script'
 import './globals.css'
 import { ThemeProvider } from '@/components/theme-provider'
 
-const inter = Inter({ subsets: ['latin'] })
+const sans = Geist({ subsets: ['latin'], variable: '--font-geist-sans' })
+const mono = Geist_Mono({ subsets: ['latin'], variable: '--font-geist-mono' })
 
 export const metadata: Metadata = {
-  title: 'LaWallet NWC — Lightning Addresses for Everyone',
+  title: 'LaWallet — Ultimate bitcoiners stack',
   description:
-    'The open-source Lightning + Nostr CRM for communities and companies. Connect your domain, deploy in minutes, give your users lightning addresses, wallets, and identity.',
-  generator: 'v0.dev'
+    'A webapp that gives your family, friends or community Lightning addresses on your own domain, and a wallet for onchain, Lightning and USDT. One address, three layers. Open source, on Umbrel, Start9 or Vercel.'
 }
+
+export const viewport: Viewport = { themeColor: '#0A0A0A' }
 
 export default function RootLayout({
   children
@@ -20,7 +22,7 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en" suppressHydrationWarning={true}>
+    <html lang="en" className={`${sans.variable} ${mono.variable}`} suppressHydrationWarning={true}>
       <head>
         <Script
           id="gtm-script"
@@ -35,7 +37,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         />
       </head>
       <body
-        className={`flex flex-col min-h-[100dvh] bg-black ${inter.className} select-none`}
+        className="flex flex-col min-h-[100dvh] bg-lw-night text-lw-text font-sans antialiased"
       >
         <noscript>
           <iframe
