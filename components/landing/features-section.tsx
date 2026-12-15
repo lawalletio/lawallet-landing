@@ -71,10 +71,10 @@ const gradientBgMap: Record<string, string> = {
 }
 
 const spotlightColorMap: Record<string, string> = {
-  'lw-gold': '245, 166, 35',
-  'nwc-purple': '139, 92, 246',
-  'lw-teal': '38, 166, 154',
-  'lw-coral': '229, 57, 53'
+  'lw-gold': '76, 141, 255',
+  'nwc-purple': '130, 175, 255',
+  'lw-teal': '130, 175, 255',
+  'lw-coral': '248, 113, 113'
 }
 
 const FeatureCard = ({

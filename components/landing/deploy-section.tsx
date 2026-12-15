@@ -3,6 +3,7 @@
 import React from "react";
 import { Terminal, ExternalLink, Copy, Check, BookOpen, ArrowRight } from "lucide-react";
 import { useScrollAnimation } from "./hooks";
+import { VERCEL_DEPLOY_URL } from "./links";
 
 const TerminalBlock = ({ commands }: { commands: string[] }) => {
   const [copied, setCopied] = React.useState(false);
@@ -49,8 +50,7 @@ const deployOptions = [
     time: "8 min",
     description:
       "One-click deploy. Perfect for communities that want to be live instantly.",
-    deployUrl:
-      "https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Flawalletio%2Flawallet-nwc&project-name=lawallet-nwc&repository-name=lawallet-nwc&root-directory=apps%2Fweb&demo-title=lawallet%20nwc&integration-ids=oac_3sK3gnG06emjIEVL09jjntDD&env=JWT_SECRET&envDescription=JWT_SECRET%20must%20be%20a%2032%2B%20character%20random%20string.%20Generate%20one%20with%3A%20openssl%20rand%20-base64%2032&envLink=https%3A%2F%2Fgithub.com%2Flawalletio%2Flawallet-nwc%2Fblob%2Fmain%2Fapps%2Fweb%2F.env.example",
+    deployUrl: VERCEL_DEPLOY_URL,
   },
   {
     logo: "/logos/docker.svg",
@@ -66,9 +66,12 @@ const deployOptions = [
   {
     logos: ["/logos/umbrel.svg", "/logos/start9.svg"],
     title: "Your Node",
-    badge: "SOON",
     description:
-      "Umbrel, Start9, or bare metal. Full sovereignty on your own hardware. One click deploy",
+      "One click from the Umbrel app store or the Start9 marketplace. Full sovereignty on your own hardware.",
+    docsUrl: "https://apps.umbrel.com/app/lawallet-nwc",
+    linkLabel: "Get it on Umbrel",
+    extraUrl: "https://marketplace.start9.com/?registry=https:%2F%2Fcommunity-registry.start9.com%2F&id=lawallet-nwc",
+    extraLabel: "Get it on Start9",
   },
 ];
 
@@ -135,11 +138,7 @@ export const DeploySection = () => {
                     />
                   </div>
                 )}
-                {option.badge ? (
-                  <span className='text-xs font-mono text-lw-gold bg-lw-gold/10 px-2.5 py-1 rounded-full uppercase tracking-wider'>
-                    {option.badge}
-                  </span>
-                ) : option.time ? (
+                {option.time ? (
                   <span className='text-xs font-mono text-lw-teal bg-lw-teal/10 px-2.5 py-1 rounded-full'>
                     ~{option.time}
                   </span>
@@ -177,7 +176,18 @@ export const DeploySection = () => {
                   rel='noopener noreferrer'
                   className='mt-3 inline-flex items-center gap-1 text-xs text-white/40 hover:text-lw-gold transition-colors duration-300'
                 >
-                  More info
+                  {option.linkLabel ?? "More info"}
+                  <ExternalLink className='h-3 w-3' />
+                </a>
+              )}
+              {option.extraUrl && (
+                <a
+                  href={option.extraUrl}
+                  target='_blank'
+                  rel='noopener noreferrer'
+                  className='mt-3 ml-4 inline-flex items-center gap-1 text-xs text-white/40 hover:text-lw-gold transition-colors duration-300'
+                >
+                  {option.extraLabel}
                   <ExternalLink className='h-3 w-3' />
                 </a>
               )}

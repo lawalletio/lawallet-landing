@@ -10,6 +10,7 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "@lawallet/branding": "github:lawalletio/branding",
     "@noble/hashes": "^2.0.1",
     "@radix-ui/react-dialog": "latest",
     "@radix-ui/react-slot": "latest",

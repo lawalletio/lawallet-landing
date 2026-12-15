@@ -219,7 +219,7 @@ export const WaitlistSection = () => {
             particleCount: 120,
             spread: 80,
             origin: { y: 0.6 },
-            colors: ['#F5A623', '#FFD580', '#26A69A', '#8B5CF6', '#ffffff'],
+            colors: ['#4C8DFF', '#82AFFF', '#F7931A', '#009393', '#ffffff'],
           })
         })
       }, 300)

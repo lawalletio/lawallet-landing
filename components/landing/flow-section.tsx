@@ -125,7 +125,7 @@ export const FlowSection = () => {
                         <img
                           src={src}
                           alt="NFC Card Design"
-                          className="w-40 sm:w-52 md:w-60 h-auto rounded-xl shadow-[0_8px_30px_-8px_rgba(0,0,0,0.6)] border border-white/[0.08] pointer-events-none select-none transition-all duration-500 group-hover/card:shadow-[0_12px_40px_-8px_rgba(245,166,35,0.2)] group-hover/card:border-white/20 group-hover/card:scale-105"
+                          className="w-40 sm:w-52 md:w-60 h-auto rounded-xl shadow-[0_8px_30px_-8px_rgba(0,0,0,0.6)] border border-white/[0.08] pointer-events-none select-none transition-all duration-500 group-hover/card:shadow-[0_12px_40px_-8px_rgba(76, 141, 255,0.2)] group-hover/card:border-white/20 group-hover/card:scale-105"
                           draggable={false}
                           loading="lazy"
                         />

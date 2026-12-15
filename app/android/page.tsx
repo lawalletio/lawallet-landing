@@ -1,30 +1,28 @@
 import type { Metadata } from 'next'
-import { AnimatedBackground, Footer } from '@/components/landing'
-import { AndroidHeader, AndroidHero, AndroidStrip } from '@/components/android/hero'
+import { AnimatedBackground, Footer, Header, Layers } from '@/components/landing'
+import { AndroidStrip } from '@/components/android/hero'
 import { Showcase } from '@/components/android/showcase'
 import { Details, DownloadCta } from '@/components/android/details'
 
 export const metadata: Metadata = {
-  title: 'LaWallet for Android — Lightning + Onchain wallet',
+  title: 'LaWallet for Android — Three layers. One wallet.',
   description:
-    'A native Android bitcoin wallet with Lightning and Onchain, hybrid custody, Silent Payments, Payjoin, NFC payments and a lightning address manager. Free and open source.',
+    'A bitcoin wallet for every day: save onchain with silent payments and payjoin, spend over Lightning, bridge with USDT on Tron and Polygon. One address for all three. Free and open source.',
 }
 
 export default function AndroidPage() {
   return (
-    <div className="android-page relative min-h-screen w-full noise-overlay">
-      <AnimatedBackground />
-      <div className="relative z-10 flex flex-col">
-        <AndroidHeader />
-        <main>
-          <AndroidHero />
-          <AndroidStrip />
-          <Showcase />
-          <Details />
-          <DownloadCta />
-        </main>
-        <Footer />
-      </div>
+    <div className="android-page relative min-h-screen w-full">
+      <AnimatedBackground layers />
+      <Header />
+      <main>
+        <Layers />
+        <AndroidStrip />
+        <Showcase />
+        <Details />
+        <DownloadCta />
+      </main>
+      <Footer />
     </div>
   )
 }
