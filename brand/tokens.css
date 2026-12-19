@@ -1,0 +1,96 @@
+/* LaWallet brand tokens — v2.0 (2026)
+   Single source for the brand manual (index.html). Import into any web project.
+   Provenance: [v1] 2023 manual · [live] shipped in landing / Android app · [new] introduced in v2 */
+
+:root {
+  /* ── Prism: identity colours [v1] ─────────────────────────── */
+  --lw-mint: #54b68c;
+  --lw-sun: #fdc800;
+  --lw-coral: #e95052;
+  --lw-sky: #3e86c1;
+  --lw-ink: #1c1c1c;   /* logo, app-icon tile, print black */
+  --lw-paper: #f4f4f4; /* light surface, print white */
+
+  /* ── Neutrals: dark-first UI ramp [live] ──────────────────── */
+  --lw-night: #0a0a0a;   /* canvas */
+  --lw-n-900: #171717;   /* card */
+  --lw-n-800: #262626;   /* raised / border */
+  --lw-n-700: #404040;
+  --lw-n-500: #737373;
+  --lw-n-400: #a3a3a3;   /* secondary text */
+  --lw-n-100: #f5f5f5;   /* primary text */
+  --lw-sheet: #16181b;   /* dialogs and bottom sheets */
+
+  /* ── Action: web / marketing [live] ───────────────────────── */
+  --lw-guita: #00836d;
+  --lw-emerald: #00a085;
+  --lw-aqua: #00c7a0;
+
+  /* ── Action: app default community theme [live] ───────────── */
+  --lw-theme: #22c55e;
+  --lw-theme-400: #16a34a;
+  --lw-theme-300: #15803d;
+  --lw-theme-200: #166534;
+
+  /* ── Network tones: one per network, never decorative [live] ─ */
+  --lw-lightning: #4c8dff;
+  --lw-bitcoin: #f7931a;
+  --lw-nostr: #937aff;
+  --lw-tether: #009393;
+  --lw-signet: #a78bfa;
+
+  /* ── Semantic [live] ──────────────────────────────────────── */
+  --lw-success: #22c55e;  /* received, settled */
+  --lw-outgoing: #f97316; /* sent, offline, warning */
+  --lw-error: #ef4444;
+  --lw-destructive: #9a1919;
+  --lw-destructive-fg: #fee2e2;
+
+  /* ── Text on Night ────────────────────────────────────────── */
+  --lw-text: #f5f5f5;                         /* 18.2:1 */
+  --lw-text-2: rgba(255, 255, 255, 0.6);      /*  7.3:1  body floor */
+  --lw-text-3: rgba(255, 255, 255, 0.5);      /*  5.3:1  captions floor */
+  --lw-text-deco: rgba(255, 255, 255, 0.25);  /*  2.1:1  decoration only */
+
+  /* ── Glass ────────────────────────────────────────────────── */
+  --lw-glass-thin: rgba(255, 255, 255, 0.04);
+  --lw-glass: rgba(255, 255, 255, 0.065);
+  --lw-glass-strong: rgba(255, 255, 255, 0.11);
+  --lw-edge: linear-gradient(180deg, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.04));
+  --lw-hairline: rgba(255, 255, 255, 0.06);
+
+  /* ── Gradients ────────────────────────────────────────────── */
+  --lw-grad-headline: linear-gradient(90deg, #0ea5e9, #00a085, #00836d);
+  --lw-grad-guita: linear-gradient(135deg, #00836d, #00a085, #00c7a0);
+  --lw-grad-lightning: linear-gradient(135deg, #7dd3fc, #38bdf8, #0ea5e9);
+  --lw-grad-nostr: linear-gradient(135deg, #a78bfa, #8b5cf6, #7c3aed);
+  --lw-grad-theme: linear-gradient(180deg, #16a34a, #15803d, #166534);
+  --lw-grad-metal: linear-gradient(180deg, #f5f5f5, #a3a3a3);
+
+  /* ── Type ─────────────────────────────────────────────────── */
+  --lw-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --lw-mono: 'DM Mono', ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
+
+  /* ── Space (4-pt base) ────────────────────────────────────── */
+  --lw-s-1: 4px;  --lw-s-2: 8px;  --lw-s-3: 12px; --lw-s-4: 16px; --lw-s-5: 24px;
+  --lw-s-6: 32px; --lw-s-7: 48px; --lw-s-8: 64px; --lw-s-9: 96px; --lw-s-10: 128px;
+
+  /* ── Radius ───────────────────────────────────────────────── */
+  --lw-r-xs: 6px;   /* tags */
+  --lw-r-sm: 12px;  /* web default, tiles */
+  --lw-r-md: 16px;  /* buttons, fields, web cards */
+  --lw-r-lg: 20px;  /* glass cards, rows, keys */
+  --lw-r-xl: 24px;  /* panels, callouts */
+  --lw-r-2xl: 28px; /* dialogs, sheets */
+  --lw-r-full: 999px;
+
+  /* ── Motion ───────────────────────────────────────────────── */
+  --lw-t-instant: 90ms;
+  --lw-t-fast: 200ms;
+  --lw-t-base: 300ms;
+  --lw-t-slow: 600ms;
+  --lw-t-reveal: 1000ms; /* web scroll reveals only */
+  --lw-ease-out: cubic-bezier(0.33, 1, 0.68, 1);    /* enter */
+  --lw-ease-in: cubic-bezier(0.4, 0, 1, 1);         /* exit */
+  --lw-ease-inout: cubic-bezier(0.65, 0, 0.35, 1);  /* move */
+}
