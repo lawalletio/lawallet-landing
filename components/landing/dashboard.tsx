@@ -211,7 +211,7 @@ export const Dashboard = () => {
       </div>
       <div className="dash-body">
         <nav aria-label="Admin demo">
-          <img src="/logos/lawallet.svg" alt="" width={84} height={15} />
+          <img src="/logos/lawallet.svg" alt="" width={81} height={15} />
           {PAGES.map((pg, i) => (
             <button key={pg.slug} type="button" aria-current={i === at ? 'page' : undefined} onClick={() => setAt(i)}>
               {pg.title}

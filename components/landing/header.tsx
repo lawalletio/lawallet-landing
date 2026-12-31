@@ -28,7 +28,7 @@ export const Header = () => {
   return (
     <header className="top" data-scrolled={scrolled}>
       <a href="/" className="top-logo">
-        <img src="/logos/lawallet.svg" alt="LaWallet" width={121} height={22} />
+        <img src="/logos/lawallet.svg" alt="LaWallet" width={119} height={22} />
       </a>
       <nav className="top-nav">{links}</nav>
       <a className="top-gh" href="https://github.com/lawalletio/" target="_blank" rel="noopener noreferrer" aria-label="LaWallet on GitHub">

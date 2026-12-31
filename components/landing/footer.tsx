@@ -7,7 +7,7 @@ const COLUMNS = [
 export const Footer = () => (
   <footer className="foot">
     <div>
-      <img src="/logos/lawallet.svg" alt="LaWallet" width={110} height={20} />
+      <img src="/logos/lawallet.svg" alt="LaWallet" width={109} height={20} />
       <p>Your keys. Your sats.</p>
     </div>
     {COLUMNS.map(([title, links]) => (
