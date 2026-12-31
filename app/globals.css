@@ -979,5 +979,6 @@ html {
 .foot b{margin-bottom:4px;font:500 11px/1 var(--lw-font-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--lw-color-text-3)}
 .foot a{font-size:14px;color:var(--lw-color-text-2);transition:color var(--lw-duration-in)}
 .foot a:hover{color:#fff}
-.foot small{grid-column:1/-1;padding-top:24px;border-top:1px solid rgb(255 255 255 / .05);font:400 12px/1 var(--lw-font-mono);color:var(--lw-color-text-3)}
+.foot small{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;padding-top:24px;border-top:1px solid rgb(255 255 255 / .05);font:400 12px/1 var(--lw-font-mono);color:var(--lw-color-text-3)}
+.foot small a{font:inherit}
 @media (max-width:720px){.foot{grid-template-columns:1fr 1fr}.foot>div{grid-column:1/-1}}

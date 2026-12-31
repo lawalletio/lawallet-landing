@@ -90,7 +90,7 @@ const REPOS = [
 
 const WEBAPP_URL = 'https://beta.lawallet.io'
 
-// Facts: lawallet-nwc README (admin dashboard), android-wallet release notes v1.9.1 / v1.10.0.
+// Facts: lawallet-nwc README (admin dashboard) and docs/MCP.md, android-wallet release notes v1.9.1 / v1.10.0.
 const TRY = [
   {
     key: 'webapp',
@@ -103,6 +103,7 @@ const TRY = [
       'Nostr login and identities for every member',
       'Bolt card fleet: designs, NTAG424 cards, activation',
       'Admin roles, activity and settings in one place',
+      'MCP server built in: connect Claude, ChatGPT or Cursor',
     ],
     page: '/webapp',
     pageCta: 'Explore the webapp',

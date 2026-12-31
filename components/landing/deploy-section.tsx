@@ -1,9 +1,9 @@
 "use client";
 
 import React from "react";
-import { Terminal, ExternalLink, Copy, Check, BookOpen, ArrowRight } from "lucide-react";
+import { Terminal, ExternalLink, Copy, Check, BookOpen, Bot, ArrowRight } from "lucide-react";
 import { useScrollAnimation } from "./hooks";
-import { VERCEL_DEPLOY_URL } from "./links";
+import { MCP_DOCS_URL, VERCEL_DEPLOY_URL } from "./links";
 
 const TerminalBlock = ({ commands }: { commands: string[] }) => {
   const [copied, setCopied] = React.useState(false);
@@ -216,16 +216,28 @@ export const DeploySection = () => {
           <p className='text-sm text-white/40 mb-4 font-mono'>
             Need the full integration guide?
           </p>
-          <a
-            href='https://docs.lawallet.io'
-            target='_blank'
-            rel='noopener noreferrer'
-            className='group inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white/[0.04] border border-white/[0.1] text-white hover:bg-white/[0.08] hover:border-lw-gold/40 hover:text-lw-gold transition-all duration-300'
-          >
-            <BookOpen className='h-4 w-4' />
-            <span className='font-semibold text-sm'>Developer documentation</span>
-            <ArrowRight className='h-4 w-4 transition-transform duration-300 group-hover:translate-x-1' />
-          </a>
+          <div className='flex flex-wrap justify-center gap-3'>
+            <a
+              href='https://docs.lawallet.io'
+              target='_blank'
+              rel='noopener noreferrer'
+              className='group inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white/[0.04] border border-white/[0.1] text-white hover:bg-white/[0.08] hover:border-lw-gold/40 hover:text-lw-gold transition-all duration-300'
+            >
+              <BookOpen className='h-4 w-4' />
+              <span className='font-semibold text-sm'>Developer documentation</span>
+              <ArrowRight className='h-4 w-4 transition-transform duration-300 group-hover:translate-x-1' />
+            </a>
+            <a
+              href={MCP_DOCS_URL}
+              target='_blank'
+              rel='noopener noreferrer'
+              className='group inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white/[0.04] border border-white/[0.1] text-white hover:bg-white/[0.08] hover:border-lw-gold/40 hover:text-lw-gold transition-all duration-300'
+            >
+              <Bot className='h-4 w-4' />
+              <span className='font-semibold text-sm'>Connect AI agents (MCP)</span>
+              <ArrowRight className='h-4 w-4 transition-transform duration-300 group-hover:translate-x-1' />
+            </a>
+          </div>
         </div>
       </div>
     </section>
