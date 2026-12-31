@@ -1,6 +1,8 @@
+import { MCP_DOCS_URL } from './links'
+
 const COLUMNS = [
   ['Products', [['Webapp', '/webapp'], ['Mobile', '/android'], ['Download', '/download']]],
-  ['Build', [['Docs', 'https://docs.lawallet.io'], ['GitHub', 'https://github.com/lawalletio'], ['Brand kit', 'https://lawalletio.github.io/branding/']]],
+  ['Build', [['Docs', 'https://docs.lawallet.io'], ['MCP', MCP_DOCS_URL], ['GitHub', 'https://github.com/lawalletio'], ['Brand kit', 'https://lawalletio.github.io/branding/']]],
   ['More', [['X', 'https://x.com/lawalletok'], ['Terms & Privacy', '/legal']]],
 ] as const
 
@@ -20,6 +22,11 @@ export const Footer = () => (
         ))}
       </nav>
     ))}
-    <small>© {new Date().getFullYear()} LaWallet. Open source, forever.</small>
+    <small>
+      <span>© {new Date().getFullYear()} LaWallet. Open source, forever.</span>
+      <span>
+        Developed by <a href="https://agustin.kassis.ar/">Agustin Kassis</a>
+      </span>
+    </small>
   </footer>
 )

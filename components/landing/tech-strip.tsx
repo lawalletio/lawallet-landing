@@ -2,7 +2,7 @@
 
 export const TechStrip = () => {
   const items = [
-    'Lightning Address', 'Nostr Identity', 'NWC', 'BoltCard', 'NIP-05', 'NIP-98',
+    'Lightning Address', 'Nostr Identity', 'NWC', 'MCP', 'BoltCard', 'NIP-05', 'NIP-98',
     'NIP-46', 'Lightning Network','LUD-21', 'Vercel', 'Netlify', 'Docker', 'Umbrel', 'Start9',
     'Nostr Identity', 'BoltCard', 'NIP-05', 'LUD-16', 'LUD-21', 'NIP-57 Zaps'
   ]
